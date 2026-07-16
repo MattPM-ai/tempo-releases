@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "tempo": {
+      "type": "http",
+      "url": "https://ba-dashboard.mattpm.ai/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TEMPO_MCP_TOKEN}"
+      }
+    }
+  }
+}

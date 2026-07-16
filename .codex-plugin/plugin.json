@@ -1,0 +1,37 @@
+{
+  "name": "tempo",
+  "version": "0.1.0",
+  "description": "Evidence-cited engineer and team assessments using facts retrieved from the Tempo MCP server.",
+  "author": {
+    "name": "Tempo",
+    "url": "https://github.com/MattPM-ai"
+  },
+  "homepage": "https://github.com/MattPM-ai/tempo-releases",
+  "repository": "https://github.com/MattPM-ai/tempo-releases",
+  "license": "UNLICENSED",
+  "keywords": [
+    "tempo",
+    "assessment",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Tempo",
+    "shortDescription": "Evidence-cited engineering assessments",
+    "longDescription": "Use Tempo facts and reusable assessment workflows to review engineers, teams, and individual tasks with citations and explicit caveats.",
+    "developerName": "Tempo",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://github.com/MattPM-ai/tempo-releases",
+    "defaultPrompt": [
+      "Assess my recent work using Tempo evidence.",
+      "How am I doing based on my Tempo facts?",
+      "Score this task using the Tempo rubric."
+    ],
+    "brandColor": "#6D5EF7"
+  }
+}

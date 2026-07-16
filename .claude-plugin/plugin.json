@@ -1,0 +1,11 @@
+{
+  "name": "tempo",
+  "description": "Evidence-cited engineer and team assessments using facts retrieved from the Tempo MCP server.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tempo"
+  },
+  "homepage": "https://github.com/MattPM-ai/tempo-releases",
+  "repository": "https://github.com/MattPM-ai/tempo-releases",
+  "license": "UNLICENSED"
+}
